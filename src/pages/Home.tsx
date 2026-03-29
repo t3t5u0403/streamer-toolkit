@@ -12,8 +12,8 @@ const tools = [
   {
     name: 'Starting Soon Screen',
     description: 'Customizable starting soon screen with countdown and branding.',
-    to: '#',
-    active: false,
+    to: '/starting-soon',
+    active: true,
     icon: '🎬',
   },
   {

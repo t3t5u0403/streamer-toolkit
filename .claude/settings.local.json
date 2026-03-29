@@ -10,7 +10,8 @@
       "Bash(export PNPM_HOME=\"/home/dio/.local/share/pnpm\" && export PATH=\"$PNPM_HOME:$PATH\" && pnpm exec tsc --noEmit 2>&1)",
       "Bash(export PNPM_HOME=\"/home/dio/.local/share/pnpm\" && export PATH=\"$PNPM_HOME:$PATH\" && pnpm build 2>&1)",
       "Bash(true:*)",
-      "Bash(export PNPM_HOME=\"/home/dio/.local/share/pnpm\" && export PATH=\"$PNPM_HOME:$PATH\" && pnpm exec tsc --noEmit 2>&1 && pnpm build 2>&1)"
+      "Bash(export PNPM_HOME=\"/home/dio/.local/share/pnpm\" && export PATH=\"$PNPM_HOME:$PATH\" && pnpm exec tsc --noEmit 2>&1 && pnpm build 2>&1)",
+      "Bash(pnpm build:*)"
     ]
   }
 }

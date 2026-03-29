@@ -1,5 +1,5 @@
 import { openDB, type IDBPDatabase } from 'idb';
-import type { Clip, BrbConfig } from '../types';
+import type { Clip, BrbConfig, StartingSoonConfig } from '../types';
 
 const DB_NAME = 'streamertools';
 const DB_VERSION = 1;
@@ -57,4 +57,26 @@ export async function getBrbConfig(): Promise<BrbConfig> {
 export async function saveBrbConfig(config: BrbConfig): Promise<void> {
   const db = await getDb();
   await db.put('config', config, CONFIG_KEY);
+}
+
+// Starting Soon Config
+const STARTING_SOON_KEY = 'startingsoon';
+
+export const defaultStartingSoonConfig: StartingSoonConfig = {
+  channelName: '',
+  message: 'Starting Soon',
+  socials: {},
+  theme: 'cyberpunk',
+  countdownEnabled: false,
+};
+
+export async function getStartingSoonConfig(): Promise<StartingSoonConfig> {
+  const db = await getDb();
+  const config = await db.get('config', STARTING_SOON_KEY);
+  return config ?? { ...defaultStartingSoonConfig };
+}
+
+export async function saveStartingSoonConfig(config: StartingSoonConfig): Promise<void> {
+  const db = await getDb();
+  await db.put('config', config, STARTING_SOON_KEY);
 }

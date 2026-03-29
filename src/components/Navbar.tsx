@@ -3,6 +3,7 @@ import { Link, useLocation } from 'react-router-dom';
 const links = [
   { to: '/', label: 'Home' },
   { to: '/brb', label: 'BRB Generator' },
+  { to: '/starting-soon', label: 'Starting Soon' },
 ];
 
 export function Navbar() {
